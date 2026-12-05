@@ -82,10 +82,16 @@ Detail lengkap: [`docs/api.md`](docs/api.md).
 
 ## Pengujian
 
+Verifikasi akhir 5 Desember 2026 (Node.js v22.23.5, Google Chrome di Linux; **belum** dicoba di laptop Windows): uji API 10 lulus, 0 gagal; uji antarmuka 28 lulus, 0 gagal; uji antarmuka tambahan 11 lulus, 0 gagal. Cakupan kode (coverage) **belum diukur**.
+
 ```powershell
-npm test                      # uji API otomatis (10 uji)
-node tools/ui-check.mjs       # uji antarmuka (butuh Playwright dan Chrome, opsional)
+npm test                          # uji API otomatis (10 skenario)
+node tools/ui-check.mjs           # uji antarmuka (butuh Playwright dan Chrome, opsional)
+node tools/ui-extra-check.mjs     # uji antarmuka tambahan (opsional)
+node tools/take-screenshots.mjs   # ambil ulang screenshot dari data demo bersih (opsional)
 ```
+
+Skrip antarmuka membutuhkan Playwright: jalankan `npm install --no-save playwright` di folder proyek (lihat [`docs/panduan-windows.md`](docs/panduan-windows.md)).
 
 Hasil dan tabel pengujian: [`docs/testing.md`](docs/testing.md).
 
@@ -107,4 +113,4 @@ Hasil dan tabel pengujian: [`docs/testing.md`](docs/testing.md).
 
 ## Dokumentasi
 
-[`docs/analisis-kebutuhan.md`](docs/analisis-kebutuhan.md), [`docs/product-backlog.md`](docs/product-backlog.md), [`docs/desain-sistem.md`](docs/desain-sistem.md), [`docs/api.md`](docs/api.md), [`docs/testing.md`](docs/testing.md), [`docs/git-workflow.md`](docs/git-workflow.md)
+[`docs/audit-akhir-uts.md`](docs/audit-akhir-uts.md), [`docs/panduan-windows.md`](docs/panduan-windows.md), [`docs/panduan-github.md`](docs/panduan-github.md), [`docs/daftar-screenshot.md`](docs/daftar-screenshot.md), [`docs/kekurangan-dan-tindak-lanjut.md`](docs/kekurangan-dan-tindak-lanjut.md), [`docs/checklist-pengumpulan.md`](docs/checklist-pengumpulan.md), [`docs/analisis-kebutuhan.md`](docs/analisis-kebutuhan.md), [`docs/product-backlog.md`](docs/product-backlog.md), [`docs/desain-sistem.md`](docs/desain-sistem.md), [`docs/api.md`](docs/api.md), [`docs/testing.md`](docs/testing.md), [`docs/git-workflow.md`](docs/git-workflow.md), [`docs/audit-dokumentasi-uts.md`](docs/audit-dokumentasi-uts.md), [`docs/laporan-A1-A3.md`](docs/laporan-A1-A3.md)
