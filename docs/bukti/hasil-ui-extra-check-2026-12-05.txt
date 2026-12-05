@@ -1,0 +1,14 @@
+# node tools/ui-extra-check.mjs (2026-12-05 16:12:42 UTC) - Google Chrome via Playwright, Node.js v22.23.5, lingkungan: container cloud Linux (bukan laptop Windows pengguna)
+LULUS  E-01 Ubah transaksi: pengeluaran bertambah tepat Rp 1.000.000 - selisih=1000000
+LULUS  E-02 Ubah perjalanan: status menjadi Berlangsung - status=Berlangsung
+LULUS  E-03 Batal hapus perjalanan: data tetap ada
+LULUS  E-04 Hapus perjalanan: perjalanan hilang, transaksinya tetap ada tanpa tautan
+LULUS  E-05 Nama kapal berisi HTML ditampilkan sebagai teks biasa - elemen img=0, teks terlihat=true, alert=0
+LULUS  E-06 Hapus kapal dari halaman detail: kembali ke daftar dan kapal hilang
+LULUS  E-07 Detail kapal yang tidak ada menampilkan pesan, bukan layar kosong
+LULUS  E-08 Alamat tidak dikenal menampilkan halaman tidak ditemukan
+LULUS  E-09 Muat ulang data demo lewat tombol: 4 kapal, 16 perjalanan, 59 transaksi - 4/16/59
+LULUS  E-10 Tombol Esc menutup form
+LULUS  E-11 Tidak ada galat konsol selama pengujian tambahan
+
+Ringkasan: 11 lulus, 0 gagal dari 11 pemeriksaan.

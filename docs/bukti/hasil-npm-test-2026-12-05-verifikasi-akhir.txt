@@ -1,0 +1,29 @@
+# npm test (2026-12-05 UTC) - Node.js v22.23.5, lingkungan: container cloud Linux (bukan laptop Windows pengguna)
+# Subtest: UTS-01 Dashboard menampilkan ringkasan yang cocok dengan data transaksi
+ok 1 - UTS-01 Dashboard menampilkan ringkasan yang cocok dengan data transaksi
+# Subtest: UTS-02..04 Tambah, edit, dan hapus kapal (hapus tidak mengganggu kapal lain)
+ok 2 - UTS-02..04 Tambah, edit, dan hapus kapal (hapus tidak mengganggu kapal lain)
+# Subtest: UTS-05 Detail kapal hanya berisi perjalanan dan transaksi kapal itu sendiri
+ok 3 - UTS-05 Detail kapal hanya berisi perjalanan dan transaksi kapal itu sendiri
+# Subtest: UTS-06..08 Tambah, edit, dan hapus perjalanan
+ok 4 - UTS-06..08 Tambah, edit, dan hapus perjalanan
+# Subtest: UTS-09..12 Tambah pemasukan, pengeluaran, edit, dan hapus transaksi
+ok 5 - UTS-09..12 Tambah pemasukan, pengeluaran, edit, dan hapus transaksi
+# Subtest: UTS-13 Filter kapal pada ringkasan dan daftar transaksi
+ok 6 - UTS-13 Filter kapal pada ringkasan dan daftar transaksi
+# Subtest: UTS-14..16 Total pemasukan, pengeluaran, dan saldo sesuai hitungan manual
+ok 7 - UTS-14..16 Total pemasukan, pengeluaran, dan saldo sesuai hitungan manual
+# Subtest: UTS-17 Validasi sisi server menolak data yang salah
+ok 8 - UTS-17 Validasi sisi server menolak data yang salah
+# Subtest: UTS-18 Data tetap ada setelah server dimatikan dan dinyalakan ulang
+ok 9 - UTS-18 Data tetap ada setelah server dimatikan dan dinyalakan ulang
+# Subtest: Tambahan: reset data demo, penghapusan perjalanan menjaga transaksi, dan keamanan berkas statis
+ok 10 - Tambahan: reset data demo, penghapusan perjalanan menjaga transaksi, dan keamanan berkas statis
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 297.952119
